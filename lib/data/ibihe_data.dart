@@ -119,6 +119,7 @@ const List<IbiheCropGuide> ibiheCropGuides = [
     icon: '🌿',
     nameFr: 'Techniques face au climat',
     nameRn: 'Ubuhinga bw’ikirere',
+    season: 'Toutes saisons',
     tipsFr: [
       'Agroforesterie : planter des arbres utiles pour protéger les sols et retenir l’eau.',
       'Fossés anti-érosifs : freiner le ruissellement sur les pentes lors des fortes pluies.',
